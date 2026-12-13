@@ -69,12 +69,12 @@ y despues inicializarla "Lector.iniciaR200()"
     - uint8_t CRC_lsb  
        
 - **t_DatosTag** Datos que nos retorna una lectura simple (comando 0x39)  
-       -  uint16_t PC  
-       - int longEP  
-       - ;uint8_t* Datos_EPC  
-       - t_BankMemory bancoMemoria  
-       - int longDatos  
-       - uint8_t* Datos  
+     -  uint16_t PC  
+     - int longEP  
+     - ;uint8_t* Datos_EPC  
+     - t_BankMemory bancoMemoria  
+     - int longDatos  
+     - uint8_t* Datos  
        
 # tipos de interes  
     

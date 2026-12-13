@@ -67,6 +67,15 @@ Tenemos varios ejemplos de su uso:
 - **Camara** Ejemplo simple de servidor de streamieng con libreria WebServer  
 - **CamaraIP** Ejemplo con la libreria *esp_http_server* ademas de streaming tiene comandos y es el utilizado en ejemplos openCV  
 - **openCV** Ejemplos para generar aplicaciones de escritorio 'C' y en python  
+- - **\python** Programas ejemplos realizados en python  
+- - - **base** Programa basico para ver la camara  
+- - - **camaraIP** Programa basico también con mas comandos, así como grabación video e imagenes  
+- - - **camarasDisponibles** Programa para ver las camaras disponibles  
   
+- - **\C** Programas ejemplos opencv realizados en C++  
+- - - **flash** Programa muy basico para ver camara y encender/apagar Flash de la camara
+- - - **base** Programa visualización de la camara, más proximo a camaraIP de python con: flash y rotación.
+
+
 <BR>  
 __Website__: https://www.pinguytaz.net
